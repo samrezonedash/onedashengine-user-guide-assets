@@ -243,14 +243,28 @@ window.GUIDE_ARTICLES_1 = [
     category: "overview",
     title: "Release Updates",
     desc: "What's new, what changed, and what's been fixed across OneDash releases.",
-    updated: "Nov 24, 2026",
+    updated: "Dec 6, 2026",
     sections: [
       {
         id: "latest",
         title: "Latest releases",
         body: (
           <>
-           <Release ver="1.21" date="November 24, 2026" defaultOpen>
+           <Release ver="1.22" date="December 6, 2026" defaultOpen>
+  <h4>New features</h4>
+  <ul>
+    <li><strong>AI Call Stats dashboard.</strong> A dashboard for AI call telephony: call results and statistics, how AI calls map to inbound calling, how many calls resulted in a scheduled appointment, and the related KPIs.</li>
+  </ul>
+  <h4>Enhancements</h4>
+  <ul>
+    <li>New manual action type: <strong>Health fair attended</strong>.</li>
+  </ul>
+  <h4>Bug fixes</h4>
+  <ul>
+    <li>Fixed an issue with manual actions.</li>
+  </ul>
+</Release>
+           <Release ver="1.21" date="November 24, 2026">
   <h4>New features</h4>
   <ul>
     <li><strong>Skip days for actions.</strong> Actions can now skip specific days, set in Data Admin.</li>
