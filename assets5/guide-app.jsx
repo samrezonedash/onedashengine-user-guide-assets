@@ -40,7 +40,7 @@ const NAV = [
     id: "act",
     label: "Product · Act",
     icon: "fa-bolt",
-    items: ["care-gaps", "automations", "sms-conversations"],
+    items: ["care-gaps", "work-queue", "automations", "sms-conversations"],
   },
   {
     id: "monitor",

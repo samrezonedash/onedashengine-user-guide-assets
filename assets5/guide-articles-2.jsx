@@ -525,7 +525,7 @@ window.GUIDE_ARTICLES_2 = [
     category: "act",
     title: "Care Gaps",
     desc: "Manage interventions, actions, and bulk operations on open care gaps.",
-    updated: "Jul 30, 2026",
+    updated: "Dec 15, 2026",
     sections: [
       {
         id: "welcome",
@@ -890,11 +890,9 @@ window.GUIDE_ARTICLES_2 = [
       },
       {
         id: "work-queue",
-        title: "Work Queue (Beta)",
+        title: "Work Queue Mode",
         body: (
-          <Hint type="warning" title="In beta">
-            <p>Work Queue surfaces a subset of care gaps for the Quality Pharmacy team to work through during the day. It is under beta testing and is not a feature being widely used by all OneDash users. If you would like to learn more about the Work Queue, please submit a ticket with your questions.</p>
-          </Hint>
+          <p>Work Queue Mode now has its own article, covering team referrals and claiming a member so no one else overlaps on your work — see <a href="#/article/work-queue"><strong>Work Queue</strong></a>.</p>
         ),
       },
       {
@@ -942,6 +940,108 @@ window.GUIDE_ARTICLES_2 = [
               <li>Actions in a specific status (multi-select)</li>
               <li>Actions completed by a specific user</li>
               <li>Action statuses</li>
+            </ul>
+          </>
+        ),
+      },
+    ],
+  },
+
+  {
+    id: "work-queue",
+    category: "act",
+    title: "Work Queue",
+    desc: "Work a focused list of members by team, claim them so no one overlaps, and handle direct referrals.",
+    updated: "Dec 15, 2026",
+    sections: [
+      {
+        id: "what-it-does",
+        title: "What the work queue does",
+        body: (
+          <>
+            <p><strong>Work Queue Mode</strong> gives you a focused list of the members who need your attention, so you can work through them one at a time without overlapping with your teammates.</p>
+            <ul>
+              <li>Lets you work through members with specific gaps and team referrals.</li>
+              <li>Shows the members who need to be addressed by team.</li>
+              <li>Lets you claim a member when you pick them up, so no one else overlaps on your work.</li>
+            </ul>
+          </>
+        ),
+      },
+      {
+        id: "turn-on",
+        title: "Turn on Work Queue Mode",
+        body: (
+          <>
+            <p>Open the <strong>Care Gaps</strong> page and switch on the <strong>Work Queue Mode</strong> toggle, found just below the Care Gaps and Actions tabs.</p>
+            <DocImage
+              src={(window.UG_ASSET_BASE || "") + "work-queue-toggle.png"}
+              alt="The top of the Care Gaps page, showing the Care Gaps and Actions tabs with a Work Queue Mode toggle switched off directly beneath them."
+              caption="The Work Queue Mode toggle on the Care Gaps page, shown switched off."
+            />
+          </>
+        ),
+      },
+      {
+        id: "choose-team",
+        title: "Choose your team",
+        body: (
+          <>
+            <p>The work queue is organized by team.</p>
+            <ul>
+              <li>Your <strong>primary team</strong> is the default view.</li>
+              <li>If you don't have a team assigned, the queue stays empty until you select one. Choose a team from the <strong>Team</strong> drop-down, then click <strong>Apply</strong>.</li>
+              <li>To view another team's work queue, use the same <strong>Team</strong> drop-down.</li>
+            </ul>
+            <DocImage
+              src={(window.UG_ASSET_BASE || "") + "work-queue-team.png"}
+              alt="Work Queue Mode switched on, with Team, Source, Sort Members By and Search Members controls above an empty queue table reading 'Select a team to view the work queue'."
+              caption="With no primary team, pick one from the Team drop-down and click Apply to load its work queue. The same row of controls filters by source, sorts members by rank, and searches by patient ID."
+            />
+          </>
+        ),
+      },
+      {
+        id: "work-a-member",
+        title: "Work a member",
+        body: (
+          <>
+            <Steps>
+              <Step title="Pick up a member">Picking up a member claims them, so no one else overlaps on your work.</Step>
+              <Step title="Work the member's gaps">Take the actions the member needs, the same way you would from the Care Gaps table.</Step>
+              <Step title="Check it off">When you're done, click the green check mark on the specific gap you addressed, or on the entire member. That gap or member is removed from your queue.</Step>
+            </Steps>
+            <Hint type="info" title="Checking it off does not complete the gap">
+              <p>It only removes the gap or member from your queue. The gap stays open in the state it was last in, and you can still find it in the main Care Gaps table.</p>
+            </Hint>
+          </>
+        ),
+      },
+      {
+        id: "comes-back",
+        title: "Will it come back after I check it off?",
+        body: (
+          <ul>
+            <li><strong>Direct referrals:</strong> No. A gap or member from a direct referral does not return unless it is referred to you again.</li>
+            <li><strong>Rule-driven members:</strong> If a gap or member is in your queue because of a rule run, whether it comes back depends on your team's specific queue.</li>
+          </ul>
+        ),
+      },
+      {
+        id: "direct-referrals",
+        title: "Direct referrals",
+        body: (
+          <>
+            <p>A member may be in your queue because of a <strong>direct referral</strong>.</p>
+            <ul>
+              <li>All of the member's open gaps show, not only specific ones.</li>
+              <li>Any referral reason that was entered with the referral also shows. Referral reasons are optional.</li>
+            </ul>
+            <h3>Closing out a referral</h3>
+            <p>When you close out a referral:</p>
+            <ul>
+              <li>A note is posted to the member's <strong>Notes</strong> tab with the referral reason that was originally indicated.</li>
+              <li>The most recent referral is marked complete in the member's <strong>Workflow</strong>.</li>
             </ul>
           </>
         ),

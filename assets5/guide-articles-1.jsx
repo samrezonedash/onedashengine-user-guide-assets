@@ -243,14 +243,26 @@ window.GUIDE_ARTICLES_1 = [
     category: "overview",
     title: "Release Updates",
     desc: "What's new, what changed, and what's been fixed across OneDash releases.",
-    updated: "Dec 6, 2026",
+    updated: "Dec 15, 2026",
     sections: [
       {
         id: "latest",
         title: "Latest releases",
         body: (
           <>
-           <Release ver="1.22" date="December 6, 2026" defaultOpen>
+           <Release ver="1.23" date="December 15, 2026" defaultOpen>
+  <h4>New features</h4>
+  <ul>
+    <li><strong>Work queue enhancements.</strong> The work queue now carries team referrals, and picking up a member claims them so no one else overlaps on your work. See <a href="#/article/work-queue">Work Queue</a>.</li>
+    <li><strong>Suppression.</strong> A set of prioritizations and settings across text templates and AI calls that holds back every message to a patient except the most important one. Where a member with four separate gaps would have received four AI calls or four texts, only the highest-priority message goes out.</li>
+  </ul>
+  <h4>Enhancements</h4>
+  <ul>
+    <li>New fax template: <strong>Medicare TRC</strong>.</li>
+    <li>Standing order providers are now blocked from receiving faxes and EHR messages.</li>
+  </ul>
+</Release>
+           <Release ver="1.22" date="December 6, 2026">
   <h4>New features</h4>
   <ul>
     <li><strong>AI Call Stats dashboard.</strong> A dashboard for AI call telephony: call results and statistics, how AI calls map to inbound calling, how many calls resulted in a scheduled appointment, and the related KPIs.</li>
