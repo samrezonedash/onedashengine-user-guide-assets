@@ -243,14 +243,34 @@ window.GUIDE_ARTICLES_1 = [
     category: "overview",
     title: "Release Updates",
     desc: "What's new, what changed, and what's been fixed across OneDash releases.",
-    updated: "Dec 15, 2026",
+    updated: "Dec 22, 2026",
     sections: [
       {
         id: "latest",
         title: "Latest releases",
         body: (
           <>
-           <Release ver="1.23" date="December 15, 2026" defaultOpen>
+           <Release ver="1.24.1" date="December 22, 2026" defaultOpen>
+  <h4>New features</h4>
+  <ul>
+    <li><strong>Automations v2.</strong> A full rewrite of automation creation in the Data Admin portal, adding next best actions, automatic retry, and multiple contact pathways.</li>
+  </ul>
+</Release>
+           <Release ver="1.24.0" date="December 22, 2026">
+  <h4>New features</h4>
+  <ul>
+    <li><strong>MD Appointments Summary dashboard.</strong> A new dashboard for MD appointment activity.</li>
+  </ul>
+  <h4>Enhancements</h4>
+  <ul>
+    <li>More patient data can now be passed into AI calling prompts.</li>
+  </ul>
+  <h4>Bug fixes</h4>
+  <ul>
+    <li>Fixes to AI call statistics.</li>
+  </ul>
+</Release>
+           <Release ver="1.23" date="December 15, 2026">
   <h4>New features</h4>
   <ul>
     <li><strong>Work queue enhancements.</strong> The work queue now carries team referrals, and picking up a member claims them so no one else overlaps on your work. See <a href="#/article/work-queue">Work Queue</a>.</li>
